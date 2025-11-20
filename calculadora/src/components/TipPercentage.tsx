@@ -25,7 +25,7 @@ type TipPercentageProps = {
 export default function TipPercentage({ setTip, tip }: TipPercentageProps) {
     return (
         <div>
-            <h3 clafssName="font-black text-2xl mb-4">Propina:</h3>
+            <h3 className="font-black text-2xl mb-4">Propina:</h3>
             <form>
                 {tipOptions.map(tipOpion => (
 
